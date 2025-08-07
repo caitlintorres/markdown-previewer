@@ -41,3 +41,28 @@ npm install
 
 # Start dev server
 npm run dev
+
+---
+
+## 📋 API Endpoints
+
+- GET /api/notes – Get all notes
+- GET /api/notes/:id – Get a note by ID
+- POST /api/notes – Create a note ({ title, content })
+- PUT /api/notes/:id – Update a note
+- DELETE /api/notes/:id – Delete a note
+
+---
+
+## 📦 Tech Stack
+
+- Node.js
+- Express.js
+
+---
+
+## 🧪 Test With
+
+- Postman
+- Insomnia
+- curl
