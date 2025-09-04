@@ -27,7 +27,7 @@ A simple, real-time Markdown Previewer built with **React**, **Vite**, and **Tai
 
 ```bash
 # Clone this repo
-git clone https://github.com/YOUR_USERNAME/markdown-previewer.git
+git clone https://github.com/caitlintorres/markdown-previewer.git
 cd markdown-previewer
 
 # Install dependencies
